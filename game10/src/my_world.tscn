@@ -10,3 +10,24 @@ script = ExtResource("2_cery3")
 [node name="Sprite2D" parent="." index="0" unique_id=1597890546]
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_cery3")
+<<<<<<< HEAD
+=======
+
+[node name="TARO" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://taro.tscn")]
+position = Vector2(77, 205)
+
+[node name="TARO2" parent="." index="3" unique_id=1759835508 instance=ExtResource("res://taro.tscn")]
+position = Vector2(378, 252)
+
+[node name="HANAKO2" parent="." index="4" unique_id=2038068488 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(66, 281)
+
+[node name="APPLE2" parent="." index="5" unique_id=1418293548 instance=ExtResource("res://apple.tscn")]
+position = Vector2(293, 162)
+
+[node name="HANAKO" parent="." index="6" unique_id=1270671327 instance=ExtResource("res://hanako.tscn")]
+position = Vector2(66, 281)
+
+[node name="APPLE" parent="." index="7" unique_id=1682283868 instance=ExtResource("res://apple.tscn")]
+position = Vector2(559, 184)
+>>>>>>> 8a81fe15b7ce91f7affc194f67c30fe97647e64a
