@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ctuqxnkeq4xjx"]
+
+[ext_resource type="Script" uid="uid://c7ctsnlg2hl3i" path="res://Hands.gd" id="2_85nag"]
+[ext_resource type="Texture2D" uid="uid://b40mlq0dhuayi" path="res://img/ダウンロード.png" id="3_qm8c2"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jxj3b"]
+radius = 83.0542
+
+[node name="Actor" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+position = Vector2(2, 1)
+script = ExtResource("2_85nag")
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+position = Vector2(2, -10)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_qm8c2")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+shape = SubResource("CircleShape2D_jxj3b")

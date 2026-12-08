@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://da5b3iwdwqb5n" path="res://new_world.gd" id="2_bic6g"]
 [ext_resource type="Texture2D" uid="uid://vyac2sv0s11u" path="res://img/0.jpg" id="2_f3ui6"]
+[ext_resource type="PackedScene" uid="uid://ctuqxnkeq4xjx" path="res://Hands.tscn" id="res://Hands.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
 
 [node name="New_World" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
@@ -10,3 +11,6 @@ script = ExtResource("2_bic6g")
 [node name="Sprite2D" parent="." index="0" unique_id=1597890546]
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_f3ui6")
+
+[node name="Actor" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://Hands.tscn")]
+position = Vector2(697, 530)
